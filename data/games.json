@@ -1,0 +1,50 @@
+{
+  "app": {
+    "nombre": "GameDevs",
+    "descripcion": "Descubre nuestros increíbles juegos móviles diseñados para entretenerte y desafiarte",
+    "version": "1.0"
+  },
+  "about": {
+    "titulo": "Quiénes Somos",
+    "descripcion": "Somos un pequeño equipo de desarrolladores apasionados por crear juegos móviles innovadores y entretenidos. Nuestra misión es llevar diversión y entretenimiento de calidad a millones de jugadores alrededor del mundo. Creemos en la importancia de crear experiencias memorables a través del diseño cuidadoso y la gameplay adictiva.",
+    "sociales": ["instagram", "tiktok"]
+  },
+  "sociales": [
+    {
+      "id": "instagram",
+      "nombre": "Instagram",
+      "url": "https://www.instagram.com/tu_usuario/",
+      "icono": "📷",
+      "color": "#E1306C"
+    },
+    {
+      "id": "tiktok",
+      "nombre": "TikTok",
+      "url": "https://www.tiktok.com/@tu_usuario",
+      "icono": "🎵",
+      "color": "#000000"
+    }
+  ],
+  "games": [
+    {
+      "id": "1",
+      "nombre": "Modo Argento",
+      "descripcion_corta": "Sumérgete en la cultura argentina con humor y desafíos",
+      "descripcion_completa": "Modo Argento es la experiencia definitiva para vivir la pasión argentina. Un juego lleno de modismos, situaciones cotidianas y desafíos que pondrán a prueba cuánto sabes realmente sobre la cultura, el asado y la pasión nacional.",
+      "imagen": "assets/img/modoArgento/portada.png",
+      "generos": ["Cultura", "Humor", "Casual"],
+      "estado": "Disponible",
+      "plataformas": [
+        {
+          "nombre": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.modo.argento",
+          "icono": "🤖"
+        }
+      ],
+      "detalles": {
+        "requiereConexion": true,
+        "idiomas": ["Español"]
+      }
+    }
+  ]
+}
